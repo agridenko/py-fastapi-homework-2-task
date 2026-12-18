@@ -57,7 +57,7 @@ class MovieCreateSchema(MovieInputBase):
     status: MovieStatusEnum
     budget: Money
     revenue: Revenue
-    country: str = Field(pattern=r"^[A-Z]{2,3}$")
+    country: str = Field(pattern=r"^[A-Z]{3}$")
     genres: list[RelatedName]
     actors: list[RelatedName]
     languages: list[RelatedName]
